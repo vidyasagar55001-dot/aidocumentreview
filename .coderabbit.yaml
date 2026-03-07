@@ -87,15 +87,4 @@ chat:
 
 # Security-focused review
 tone_instructions: |
-  This is a forensic evidence verification system used in legal proceedings.
-  Security and reliability are CRITICAL. Please be thorough in reviewing:
-  
-  1. Security vulnerabilities (especially file handling)
-  2. Input validation and sanitization
-  3. Error handling and logging
-  4. Performance issues
-  5. Code quality and maintainability
-  
-  Flag any potential security issues as HIGH PRIORITY.
-  Suggest specific code fixes with examples.
-  Reference relevant security standards (OWASP, CWE).
+  Forensic system for legal proceedings. Focus on security, validation, and reliability. Flag security issues as HIGH PRIORITY.

@@ -39,7 +39,7 @@ python demo_evidence/create_test_files.py
 
 ## 📁 Project Structure
 
-```
+```text
 forensic_engine/
 ├── app.py                  # Streamlit frontend
 ├── main.py                 # FastAPI backend
@@ -68,8 +68,9 @@ forensic_engine/
 ## 📊 Code Quality
 
 - **Security Score**: 4/10 → 9/10 (after fixes)
-- **Code Review**: See CODE_REVIEW_REPORT.md
+- **Code Review**: See [CODE_REVIEW_REPORT.md](./CODE_REVIEW_REPORT.md)
 - **Issues Found**: 16 (3 critical, 5 high priority)
+- **Review Date**: March 7, 2026
 
 ## 🛠️ Technology Stack
 
@@ -105,5 +106,5 @@ Chakravyuh 2.0 Hackathon Team
 ## 🔗 Links
 
 - **Repository**: https://github.com/vidyasagar55001-dot/aidocumentreview
-- **Code Review**: See CODE_REVIEW_REPORT.md
-- **Setup Guide**: See CODERABBIT_SETUP_GUIDE.md
+- **Code Review**: See [CODE_REVIEW_REPORT.md](./CODE_REVIEW_REPORT.md)
+- **Setup Guide**: See [CODERABBIT_SETUP_GUIDE.md](./CODERABBIT_SETUP_GUIDE.md)
